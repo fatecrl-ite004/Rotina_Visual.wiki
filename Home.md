@@ -26,8 +26,6 @@ O usuário se encontra confuso e sobrecarregado ao ter que organizar rotinas par
 - Apresentação de imprevistos de forma sensível;
 - Opção de adicionar pictogramas ilimitados para a comunicação com autistas não-verbais.
 
-> **Destaque (em negrito ou itálico) funcionalidades que são diferenciais**
-
 ## Diferencial / Concorrência
 
 ### PICTALK BUDDY
